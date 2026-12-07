@@ -1,0 +1,16 @@
+data/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.csv
+*.xlsx
+*.xls
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.DS_Store
+Thumbs.db
